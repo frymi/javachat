@@ -1,7 +1,5 @@
 # JavaChat – dokumentace (PHP verze)
 
-Modul připravila AI (RŠ).
-
 Webový chat ve stylu JavaChatu z přelomu tisíciletí: text se píše do řádku dole a ostatní ho
 v horním okně vidí přibývat i mazat ještě před odesláním.
 
